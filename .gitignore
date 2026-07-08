@@ -1,0 +1,70 @@
+# =========================
+# Verilog Simulation Files
+# =========================
+
+# Waveform dumps
+*.vcd
+*.fst
+*.ghw
+
+# Icarus Verilog generated files
+*.vvp
+*.out
+*.o
+
+# Simulation executables
+a.out
+hello
+
+# Specific generated waveform files
+uart_rx.vcd
+uart_tx.vcd
+uart_loopback.vcd
+
+
+# =========================
+# Synthesis / FPGA Tools
+# =========================
+
+# Vivado
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Quartus
+db/
+incremental_db/
+*.qws
+*.smsg
+*.rpt
+
+
+# =========================
+# Temporary Files
+# =========================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+
+# =========================
+# OS Generated Files
+# =========================
+
+# Linux
+*.swp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
